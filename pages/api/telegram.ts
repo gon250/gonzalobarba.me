@@ -7,7 +7,8 @@ import type { NextApiRequest, NextApiResponse } from "next";
 //
 // Env (Vercel → Settings → Environment Variables, Production):
 //   APPS_BOT_WEBHOOK_SECRET  the secret_token given to Telegram's setWebhook (apps-bot/scripts/setup-telegram-commands.sh)
-//   APPS_BOT_CHAT_ID         the only chat allowed to ask
+//   APPS_BOT_CHAT_ID         the only chat allowed to ask; optional, defaults to the site's TELEGRAM_CHAT_ID
+//                            (a private chat's id is the person's id, the same with every bot)
 //   APPS_BOT_GITHUB_TOKEN    fine-grained token, repository gon250/apps-bot only, permission Actions: read and write
 
 const REPO = "gon250/apps-bot";
@@ -33,7 +34,7 @@ export default async function handler(req: NextApiRequest, res: NextApiResponse)
   }
 
   const secret = process.env.APPS_BOT_WEBHOOK_SECRET;
-  const allowedChat = process.env.APPS_BOT_CHAT_ID;
+  const allowedChat = process.env.APPS_BOT_CHAT_ID || process.env.TELEGRAM_CHAT_ID;
   const githubToken = process.env.APPS_BOT_GITHUB_TOKEN;
   if (!secret || !allowedChat || !githubToken) {
     return res.status(500).json({ message: "Missing apps bot configuration" });
