@@ -4,7 +4,7 @@
 export type Lang = "en" | "es";
 
 export const APP_STORE_URL = "https://apps.apple.com/app/id6833396669";
-export const UPDATED = { en: "Last updated: 13 November 2026", es: "Última actualización: 13 de noviembre de 2026" };
+export const UPDATED = { en: "Last updated: 28 November 2026", es: "Última actualización: 28 de noviembre de 2026" };
 
 type Section = { title: string; paragraphs?: string[]; items?: string[]; after?: string[] };
 
@@ -71,6 +71,7 @@ export const content = {
             "Events use a random identifier created on your device. It is not linked to your name, email, Apple Account or advertising identifier.",
             "Numbers are sent only as ranges (for example \"10–20 a week\"), never exact amounts. We never send what you type.",
             "Technical details are included: app version, iOS version, device model and language.",
+            "If you installed Exvaper from an Apple Ads ad, the app asks Apple once which campaign it came from (campaign, ad group, search keyword and country) and adds it to the events, so we know which ads work. Apple provides this without the advertising identifier and without tracking you across apps.",
             "As with any internet connection, your IP address is part of each request. We don't use it to locate or identify you.",
           ],
           after: ["We process these statistics on the basis of our legitimate interest in improving the app and keep them only as long as they are useful for that. You can object at any time through the contact form."],
@@ -149,6 +150,7 @@ export const content = {
             "Los eventos usan un identificador aleatorio creado en tu dispositivo. No está vinculado a tu nombre, tu email, tu cuenta de Apple ni al identificador de publicidad.",
             "Los números se envían solo como rangos (por ejemplo, \"10–20 a la semana\"), nunca cantidades exactas. Nunca enviamos lo que escribes.",
             "Se incluyen datos técnicos: versión de la app, versión de iOS, modelo de dispositivo e idioma.",
+            "Si instalaste Exvaper desde un anuncio de Apple Ads, la app pregunta una vez a Apple de qué campaña venía (campaña, grupo de anuncios, palabra de búsqueda y país) y lo añade a los eventos, para saber qué anuncios funcionan. Apple lo facilita sin el identificador de publicidad y sin rastrearte entre apps.",
             "Como en cualquier conexión a internet, tu dirección IP forma parte de cada petición. No la usamos para localizarte ni identificarte.",
           ],
           after: ["Tratamos estas estadísticas por nuestro interés legítimo en mejorar la app y solo las conservamos mientras sean útiles para ello. Puedes oponerte cuando quieras a través del formulario de contacto."],
