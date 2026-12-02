@@ -53,6 +53,7 @@ export default function GigabyeLayout({ lang, title, children, gallery = false }
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
                 <Link href={APP_STORE_URL} className="font-semibold text-gray-900 underline decoration-[#D4FF3F] decoration-4 underline-offset-4 dark:text-[#D4FF3F] dark:no-underline hover:underline">{t.download}</Link>
                 <Link href={`/gigabye${query}`} className="text-blue-600 hover:underline">{t.supportLink}</Link>
+                <Link href={lang === "es" ? "/gigabye/guias" : "/gigabye/guides"} className="text-blue-600 hover:underline">{t.guidesLink}</Link>
                 <Link href={`/gigabye/privacy${query}`} className="text-blue-600 hover:underline">{t.privacyLink}</Link>
               </div>
             </div>

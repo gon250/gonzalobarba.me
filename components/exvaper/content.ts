@@ -16,6 +16,7 @@ export const content = {
     download: "Download on the App Store",
     privacyLink: "Privacy policy",
     supportLink: "Help & support",
+    guidesLink: "Guides",
     support: {
       title: "Exvaper – Help & Support",
       heading: "Help & support",
@@ -95,6 +96,7 @@ export const content = {
     download: "Descargar en el App Store",
     privacyLink: "Política de privacidad",
     supportLink: "Ayuda y soporte",
+    guidesLink: "Guías",
     support: {
       title: "Exvaper – Ayuda y soporte",
       heading: "Ayuda y soporte",
