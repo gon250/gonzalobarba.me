@@ -4,8 +4,18 @@ import { useTheme } from "next-themes";
 import { useLanguage } from "../contexts/LanguageContext";
 import profilePic from "../public/me-ios.jpg";
 
-export default function Header() {
-  const { language, setLanguage, t } = useLanguage();
+type HeaderProps = {
+  /// Pages with a URL per language (the guides): the language button goes to the other language's page.
+  languageLinks?: Partial<Record<"en" | "es", string>>;
+  /// The language of such a page, which wins over the site setting.
+  pageLanguage?: "en" | "es";
+};
+
+export default function Header({ languageLinks, pageLanguage }: HeaderProps = {}) {
+  const { language: siteLanguage, setLanguage, t } = useLanguage();
+  const language = pageLanguage ?? siteLanguage;
+  const otherLanguage = language === "en" ? "es" : "en";
+  const otherLink = languageLinks?.[otherLanguage];
   const { resolvedTheme, setTheme } = useTheme();
   const isDark = resolvedTheme === "dark";
 
@@ -19,13 +29,24 @@ export default function Header() {
           </span>
         </div>
         <div className="flex items-center gap-2 sm:gap-3">
-          <button
-            onClick={() => setLanguage(language === 'en' ? 'es' : 'en')}
-            className="px-2 py-1 sm:px-3 sm:py-1.5 text-xs sm:text-sm font-semibold rounded-md bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-200"
-            aria-label="Toggle language"
-          >
-            {language === 'en' ? 'ES' : 'EN'}
-          </button>
+          {otherLink ? (
+            <Link
+              href={otherLink}
+              hrefLang={otherLanguage}
+              className="px-2 py-1 sm:px-3 sm:py-1.5 text-xs sm:text-sm font-semibold rounded-md bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-200"
+              aria-label={otherLanguage === "es" ? "Leer en español" : "Read in English"}
+            >
+              {otherLanguage.toUpperCase()}
+            </Link>
+          ) : !languageLinks ? (
+            <button
+              onClick={() => setLanguage(otherLanguage)}
+              className="px-2 py-1 sm:px-3 sm:py-1.5 text-xs sm:text-sm font-semibold rounded-md bg-gray-200 dark:bg-gray-700 text-gray-700 dark:text-gray-300 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-200"
+              aria-label="Toggle language"
+            >
+              {otherLanguage.toUpperCase()}
+            </button>
+          ) : null}
           <button
             onClick={() => setTheme(isDark ? 'light' : 'dark')}
             className="p-2 rounded-lg bg-gray-200 dark:bg-gray-700 hover:bg-gray-300 dark:hover:bg-gray-600 transition-colors duration-200"

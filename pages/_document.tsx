@@ -1,8 +1,10 @@
-import { Html, Head, Main, NextScript } from 'next/document'
+import { Html, Head, Main, NextScript, DocumentProps } from 'next/document'
 
-export default function Document() {
+// Pages with a URL per language set <html lang> from their path: the Spanish guides live under /guias.
+export default function Document({ __NEXT_DATA__ }: DocumentProps) {
+  const lang = __NEXT_DATA__.page.includes('/guias') ? 'es' : 'en'
   return (
-    <Html lang="en">
+    <Html lang={lang}>
       <Head>
         <script
           defer

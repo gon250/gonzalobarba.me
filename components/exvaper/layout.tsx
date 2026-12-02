@@ -53,6 +53,7 @@ export default function ExvaperLayout({ lang, title, children, gallery = false }
               <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm">
                 <Link href={APP_STORE_URL} className="font-semibold text-[#2B2BFF] dark:text-[#8B8BFF] hover:underline">{t.download}</Link>
                 <Link href={`/exvaper${query}`} className="text-blue-600 hover:underline">{t.supportLink}</Link>
+                <Link href={lang === "es" ? "/exvaper/guias" : "/exvaper/guides"} className="text-blue-600 hover:underline">{t.guidesLink}</Link>
                 <Link href={`/exvaper/privacy${query}`} className="text-blue-600 hover:underline">{t.privacyLink}</Link>
               </div>
             </div>
