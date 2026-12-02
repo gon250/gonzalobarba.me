@@ -190,7 +190,7 @@ export default function Home() {
                     <p className="mr-auto font-bold lg:text-lg text-gray-900 dark:text-white">{t('home.projects.gigabye.name')}</p>
                     <div className="flex gap-2">
                       <span
-                        className="bg-blue-100 text-blue-800 dark:bg-blue-900 dark:text-blue-200 text-xs font-medium me-2 px-2.5 py-0.5 rounded border border-blue-400 dark:border-blue-600"
+                        className="bg-green-100 text-green-800 dark:bg-green-900 dark:text-green-200 text-xs font-medium me-2 px-2.5 py-0.5 rounded border border-green-400 dark:border-green-600"
                       >
                         {t('home.projects.gigabye.status')}
                       </span>

@@ -111,7 +111,7 @@ const translations = {
         gigabye: {
           name: 'Gigabye',
           description: 'iOS photo cleaner: finds similar shots, old screenshots and blurry photos, selects them for you and frees up gigabytes in one tap. One payment.',
-          status: 'Coming soon'
+          status: 'Active'
         }
       }
     },
@@ -279,7 +279,7 @@ const translations = {
         gigabye: {
           name: 'Gigabye',
           description: 'Limpiador de fotos para iOS: encuentra fotos parecidas, capturas viejas y fotos borrosas, las selecciona por ti y libera gigas de un toque. Un solo pago.',
-          status: 'Próximamente'
+          status: 'Activo'
         }
       }
     },
