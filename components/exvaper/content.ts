@@ -4,7 +4,7 @@
 export type Lang = "en" | "es";
 
 export const APP_STORE_URL = "https://apps.apple.com/app/id6833396669";
-export const UPDATED = { en: "Last updated: 28 November 2026", es: "Última actualización: 28 de noviembre de 2026" };
+export const UPDATED = { en: "Last updated: 14 December 2026", es: "Última actualización: 14 de diciembre de 2026" };
 
 type Section = { title: string; paragraphs?: string[]; items?: string[]; after?: string[] };
 
@@ -12,7 +12,7 @@ export const content = {
   en: {
     backToHome: "← Back to home",
     tagline: "Quit vaping, calmly. Beat cravings in 2 minutes, watch your streak and savings grow, and turn every clean day into a doodle. One payment, no subscription.",
-    galleryAlt: ["Today: your streak, money saved and next milestone", "Craving SOS: 2 minutes of guided breathing", "Your year: every clean day becomes a doodle", "One payment, no subscription, 3 days free"],
+    galleryAlt: ["Today: your streak, money saved and next milestone", "Craving SOS: 2 minutes of guided breathing", "Your year: every clean day becomes a doodle", "Not ready yet? Cut down with a daily limit that drops until your quit date"],
     download: "Download on the App Store",
     privacyLink: "Privacy policy",
     supportLink: "Help & support",
@@ -37,7 +37,7 @@ export const content = {
       },
       faq: [
         ["How do I restore my purchase?", "Open Settings in Exvaper and tap Restore purchases, using the same Apple Account you bought it with. The paywall also has a Restore button."],
-        ["How does the free trial work?", "The trial is free for 3 days and doesn't renew. Nothing is charged unless you buy the lifetime unlock. After the trial, your streak, savings and craving SOS stay free and your data is kept."],
+        ["What is free and what does the purchase unlock?", "Your streak, the money you save, the craving SOS, logging your puffs, the first health milestones and the small widget are free, with no time limit. A single payment unlocks the rest forever: the full cut-down plan, every milestone and a savings goal, your craving patterns and the other widgets. Exvaper no longer offers a free trial; if you started one before, it runs until its end and your data is kept."],
         ["Is there a subscription?", "No. Exvaper is a single payment that unlocks everything forever."],
         ["How is the money saved calculated?", "From what you told us you spend each week, for the time you've been vape-free. If your price changes, update it in Settings → Edit my plan: it applies from that day on, and earlier savings keep the old price."],
         ["I slipped. Do I lose my streak?", "No. Tap I slipped on Today. A few puffs keep your streak. If you're vaping again, you can start a new streak; your history and longest streak are kept."],
@@ -77,8 +77,8 @@ export const content = {
           ],
           after: ["We process these statistics on the basis of our legitimate interest in improving the app and keep them only as long as they are useful for that. You can object at any time through the contact form."],
         },
-        { title: "4. Purchases", paragraphs: ["The free trial and the lifetime unlock are processed by Apple through the App Store. We never see your payment details. The app only checks with Apple whether a purchase is active."] },
-        { title: "5. Notifications", paragraphs: ["Reminders about milestones, your trial and, while cutting down, logging your puffs are scheduled on your iPhone. No notification data is sent to us."] },
+        { title: "4. Purchases", paragraphs: ["The lifetime unlock, and any free trial started in an earlier version of the app, are processed by Apple through the App Store. We never see your payment details. The app only checks with Apple whether a purchase is active."] },
+        { title: "5. Notifications", paragraphs: ["Reminders about milestones, your plan and, while cutting down, logging your puffs are scheduled on your iPhone. No notification data is sent to us."] },
         { title: "6. Contact form", paragraphs: ["If you write to us, we receive your name, email and message, and use them only to reply to you. We delete them once your request is resolved."] },
         { title: "7. Children", paragraphs: ["Exvaper is rated for ages 12 and over on the App Store. We don't knowingly collect personal data from children. If you are a parent and have a question, contact us."] },
         {
@@ -92,7 +92,7 @@ export const content = {
   es: {
     backToHome: "← Volver al inicio",
     tagline: "Deja de vapear con calma. Supera los antojos en 2 minutos, mira cómo crecen tu racha y tus ahorros y convierte cada día limpio en un dibujo. Un solo pago, sin suscripción.",
-    galleryAlt: ["Hoy: tu racha, el dinero ahorrado y tu próximo logro", "SOS antojo: 2 minutos de respiración guiada", "Tu año: cada día limpio se convierte en un dibujo", "Un solo pago, sin suscripción, 3 días gratis"],
+    galleryAlt: ["Hoy: tu racha, el dinero ahorrado y tu próximo logro", "SOS antojo: 2 minutos de respiración guiada", "Tu año: cada día limpio se convierte en un dibujo", "¿Aún no? Reduce con un límite diario que baja hasta tu fecha"],
     download: "Descargar en el App Store",
     privacyLink: "Política de privacidad",
     supportLink: "Ayuda y soporte",
@@ -117,7 +117,7 @@ export const content = {
       },
       faq: [
         ["¿Cómo restauro mi compra?", "Abre Ajustes en Exvaper y toca Restaurar compras, con la misma cuenta de Apple con la que compraste. La pantalla de pago también tiene un botón Restaurar."],
-        ["¿Cómo funciona la prueba gratis?", "La prueba es gratis durante 3 días y no se renueva. No se cobra nada salvo que compres el desbloqueo para siempre. Al acabar, tu racha, tus ahorros y el SOS siguen gratis y tus datos se conservan."],
+        ["¿Qué es gratis y qué desbloquea la compra?", "Tu racha, el dinero que ahorras, el SOS de antojo, apuntar tus caladas, los primeros logros de salud y el widget pequeño son gratis, sin límite de tiempo. Un único pago desbloquea el resto para siempre: el plan de reducción completo, todos los logros y un objetivo de ahorro, tus patrones de antojos y los demás widgets. Exvaper ya no ofrece prueba gratis; si empezaste una antes, dura hasta el final y tus datos se conservan."],
         ["¿Hay suscripción?", "No. Exvaper es un único pago que lo desbloquea todo para siempre."],
         ["¿Cómo se calcula el dinero ahorrado?", "Con lo que nos dijiste que gastas cada semana, durante el tiempo que llevas sin vapear. Si cambia el precio, actualízalo en Ajustes → Editar mi plan: cuenta desde ese día y lo ya ahorrado mantiene el precio anterior."],
         ["He fallado. ¿Pierdo mi racha?", "No. Toca He fallado en Hoy. Unas caladas mantienen tu racha. Si has vuelto a vapear, puedes empezar una racha nueva; tu historial y tu racha más larga se guardan."],
@@ -157,8 +157,8 @@ export const content = {
           ],
           after: ["Tratamos estas estadísticas por nuestro interés legítimo en mejorar la app y solo las conservamos mientras sean útiles para ello. Puedes oponerte cuando quieras a través del formulario de contacto."],
         },
-        { title: "4. Compras", paragraphs: ["La prueba gratis y el desbloqueo para siempre los procesa Apple a través del App Store. Nunca vemos tus datos de pago. La app solo consulta a Apple si una compra está activa."] },
-        { title: "5. Notificaciones", paragraphs: ["Los recordatorios de logros, de tu prueba y, mientras reduces, de apuntar tus caladas se programan en tu iPhone. No se nos envía ningún dato de las notificaciones."] },
+        { title: "4. Compras", paragraphs: ["El desbloqueo para siempre, y las pruebas gratis empezadas en versiones anteriores de la app, los procesa Apple a través del App Store. Nunca vemos tus datos de pago. La app solo consulta a Apple si una compra está activa."] },
+        { title: "5. Notificaciones", paragraphs: ["Los recordatorios de logros, de tu plan y, mientras reduces, de apuntar tus caladas se programan en tu iPhone. No se nos envía ningún dato de las notificaciones."] },
         { title: "6. Formulario de contacto", paragraphs: ["Si nos escribes, recibimos tu nombre, tu email y tu mensaje, y solo los usamos para responderte. Los borramos cuando tu consulta queda resuelta."] },
         { title: "7. Menores", paragraphs: ["Exvaper está clasificada para mayores de 12 años en el App Store. No recogemos conscientemente datos personales de menores. Si eres padre, madre o tutor y tienes una duda, contáctanos."] },
         {
