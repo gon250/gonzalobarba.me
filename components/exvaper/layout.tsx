@@ -23,7 +23,7 @@ export function useExvaperLanguage(): Lang {
   return requested === "es" || requested === "en" ? requested : language;
 }
 
-const GALLERY = ["1-streak", "2-sos", "3-year", "7-pay-once"];
+const GALLERY = ["1-streak", "2-sos", "3-year", "4-cutdown"];
 
 export default function ExvaperLayout({ lang, title, children, gallery = false }: { lang: Lang; title: string; children: ReactNode; gallery?: boolean }) {
   const t = content[lang];
