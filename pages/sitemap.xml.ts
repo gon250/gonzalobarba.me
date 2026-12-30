@@ -3,7 +3,7 @@ import { SITE_URL } from "../components/guides/apps";
 import { allGuidePages } from "../components/guides/registry";
 
 // The site's pages without a URL per language. The guides add theirs, with hreflang alternates.
-const PAGES = ["/", "/exvaper", "/exvaper/privacy", "/gigabye", "/gigabye/privacy", "/balanzia", "/mareas-sanlucar"];
+const PAGES = ["/", "/exvaper", "/exvaper/privacy", "/gigabye", "/gigabye/privacy", "/nonomar", "/nonomar/privacy", "/balanzia", "/mareas-sanlucar"];
 
 function escape(value: string): string {
   return value.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");

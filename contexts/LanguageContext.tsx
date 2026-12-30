@@ -108,6 +108,11 @@ const translations = {
           description: 'iOS app to quit vaping: 2-minute craving SOS, streak, money saved and a year of doodles. One payment.',
           status: 'Active'
         },
+        nonomar: {
+          name: 'Nonomar',
+          description: 'iOS nonogram game about the animals of the sea and rivers: dig in the sand, follow the numbers and collect every animal as a card. One payment.',
+          status: 'Coming soon'
+        },
         gigabye: {
           name: 'Gigabye',
           description: 'iOS photo cleaner: finds similar shots, old screenshots and blurry photos, selects them for you and frees up gigabytes in one tap. One payment.',
@@ -275,6 +280,11 @@ const translations = {
           name: 'Exvaper',
           description: 'App iOS para dejar de vapear: SOS de antojos en 2 minutos, racha, dinero ahorrado y un año de dibujos. Un solo pago.',
           status: 'Activo'
+        },
+        nonomar: {
+          name: 'Nonomar',
+          description: 'Juego de nonogramas para iOS sobre los animales del mar y los ríos: cava en la arena, sigue los números y colecciona cada animal en un cromo. Un solo pago.',
+          status: 'Próximamente'
         },
         gigabye: {
           name: 'Gigabye',
